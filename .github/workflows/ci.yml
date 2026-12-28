@@ -9,6 +9,22 @@ permissions:
   contents: read
 
 jobs:
+  malware-scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Install ClamAV and update signatures
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends clamav clamav-freshclam
+          sudo systemctl stop clamav-freshclam
+          sudo freshclam
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Scan repository files
+        run: clamscan --recursive --infected --alert-exceeds-max --exclude-dir='^\./\.git$' .
+
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 10
