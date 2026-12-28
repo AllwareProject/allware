@@ -1,6 +1,6 @@
 # Allware
 
-**Not random code. Random functionality. Unpredictable evolution.**
+**Not random code. Just unexpected functionality and unpredictable evolution.**
 
 Allware is an open-source experiment in collective software evolution. It begins with a working program that prints `Hello, world!`. It has no predetermined purpose or roadmap. What happens when contributors decide, one change at a time, what a piece of software becomes?
 
@@ -17,6 +17,8 @@ Anyone can contribute, human or AI. Add something completely unrelated to what c
 Maintainers protect these rules. Contributors give Allware its direction.
 
 ## Build, run, and test
+
+Allware starts with Rust. Where it goes from there is up to its contributors. You can introduce another language or rethink the architecture as the software evolves.
 
 From the repository root, use stable Rust and Cargo.
 
