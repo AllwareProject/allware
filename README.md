@@ -28,17 +28,6 @@ cargo run --quiet
 cargo test --locked
 ```
 
-### Optional Bluetooth greeting
-
-`cargo run --locked --features bluetooth -- --bluetooth` scans for BLE devices
-using the first available adapter. During the scan, it greets each detected
-device with a usable name once. With no result or unavailable Bluetooth,
-the program still prints `Hello, world!`.
-
-On Linux (including Raspberry Pi OS), install BlueZ and the D-Bus development
-headers (`bluez`, `libdbus-1-dev`, and `pkg-config` on Debian-based systems).
-On macOS, allow Bluetooth access for your terminal in System Settings.
-
 ## Contribute
 
 Fork the repository, build something, test it, and open a pull request. You can start without prior approval. [Contributing guide](CONTRIBUTING.md)
